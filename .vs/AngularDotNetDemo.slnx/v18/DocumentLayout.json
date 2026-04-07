@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Development\\AngularDotNetDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\services\\aiagentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\services\\aiagentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\controllers\\agentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\controllers\\agentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\models\\todoitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\models\\todoitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|d:\\development\\angulardotnetdemo\\angulardotnetdemo\\dto\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB804F8E-D3B3-AAD9-7320-203BCBCF32D2}|AngularDotNetDemo\\AngularDotNetDemo.csproj|solutionrelative:angulardotnetdemo\\dto\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AiAgentService.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Services\\AiAgentService.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Services\\AiAgentService.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Services\\AiAgentService.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Services\\AiAgentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T12:27:19.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoItemModel.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Models\\TodoItemModel.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Models\\TodoItemModel.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Models\\TodoItemModel.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Models\\TodoItemModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:36:13.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Controllers\\TodoController.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Controllers\\TodoController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:05:09.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:14:22.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Program.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Program.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Program.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:18:27.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AgentController.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Controllers\\AgentController.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Controllers\\AgentController.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Controllers\\AgentController.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Controllers\\AgentController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T12:29:21.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\appsettings.json",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\appsettings.json",
+              "RelativeToolTip": "AngularDotNetDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T12:39:31.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:40:15.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\DTO\\TodoItem.cs",
+              "RelativeDocumentMoniker": "AngularDotNetDemo\\DTO\\TodoItem.cs",
+              "ToolTip": "D:\\Development\\AngularDotNetDemo\\AngularDotNetDemo\\DTO\\TodoItem.cs",
+              "RelativeToolTip": "AngularDotNetDemo\\DTO\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:53:53.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
